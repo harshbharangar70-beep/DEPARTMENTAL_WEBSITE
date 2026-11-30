@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSE Department | Faculty</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">Dept. of CSE</a>
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="faculty.html" class="active">Faculty</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="labs-notices.html">Labs & Notices</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header class="page-header">
+    <div class="container">
+        <h1>Our Faculty</h1>
+        <p>Meet the educators and mentors guiding future innovators.</p>
+    </div>
+</header>
+
+<!-- HOD -->
+<section>
+    <div class="container">
+        <div class="section-title">
+            <h2>Head of Department</h2>
+        </div>
+
+        <div class="card hod-card">
+            <div class="avatar">HOD</div>
+
+            <div>
+                <h2>Dr. A. Sharma</h2>
+                <p><strong>Head of Department</strong></p>
+                <p><strong>Qualification:</strong> Ph.D. in Computer Science</p>
+                <p>
+                    <strong>Research Interests:</strong>
+                    Artificial Intelligence, Machine Learning and Computing
+                </p>
+                <p>
+                    Welcome to the Department of Computer Science and
+                    Engineering. We strive to create a learning environment
+                    where students explore new ideas, develop practical
+                    skills and contribute to technological advancement.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FACULTY -->
+<section style="background:#e0f2fe;">
+    <div class="container">
+        <div class="section-title">
+            <h2>Faculty Members</h2>
+        </div>
+
+        <div class="form-group">
+            <input type="text" id="facultySearch"
+                   placeholder="Search faculty by name, qualification or specialization...">
+        </div>
+
+        <div class="form-group">
+            <select id="specializationFilter">
+                <option value="All">All Specializations</option>
+                <option value="AI & Machine Learning">AI & Machine Learning</option>
+                <option value="Cloud & Networks">Cloud & Networks</option>
+                <option value="Data Science">Data Science</option>
+                <option value="Cybersecurity">Cybersecurity</option>
+            </select>
+        </div>
+
+        <div class="grid">
+
+            <div class="card faculty-card"
+                 data-specialization="AI & Machine Learning">
+                <div class="avatar">AS</div>
+                <h3>Dr. A. Sharma</h3>
+                <p>Professor</p>
+                <p>Ph.D. in Computer Science</p>
+                <p>AI & Machine Learning</p>
+                <p>Email: a.sharma@college.edu</p>
+            </div>
+
+            <div class="card faculty-card"
+                 data-specialization="Cloud & Networks">
+                <div class="avatar">RK</div>
+                <h3>Dr. R. Kumar</h3>
+                <p>Associate Professor</p>
+                <p>Ph.D. in Computer Networks</p>
+                <p>Cloud & Networks</p>
+                <p>Email: r.kumar@college.edu</p>
+            </div>
+
+            <div class="card faculty-card"
+                 data-specialization="Data Science">
+                <div class="avatar">SP</div>
+                <h3>Dr. S. Patel</h3>
+                <p>Assistant Professor</p>
+                <p>Ph.D. in Data Science</p>
+                <p>Data Science</p>
+                <p>Email: s.patel@college.edu</p>
+            </div>
+
+            <div class="card faculty-card"
+                 data-specialization="Cybersecurity">
+                <div class="avatar">NG</div>
+                <h3>Prof. N. Gupta</h3>
+                <p>Assistant Professor</p>
+                <p>M.Tech. in Information Security</p>
+                <p>Cybersecurity</p>
+                <p>Email: n.gupta@college.edu</p>
+            </div>
+
+            <div class="card faculty-card"
+                 data-specialization="AI & Machine Learning">
+                <div class="avatar">MV</div>
+                <h3>Dr. M. Verma</h3>
+                <p>Associate Professor</p>
+                <p>Ph.D. in Artificial Intelligence</p>
+                <p>AI & Machine Learning</p>
+                <p>Email: m.verma@college.edu</p>
+            </div>
+
+            <div class="card faculty-card"
+                 data-specialization="Cloud & Networks">
+                <div class="avatar">PD</div>
+                <h3>Prof. P. Das</h3>
+                <p>Assistant Professor</p>
+                <p>M.Tech. in Computer Science</p>
+                <p>Cloud & Networks</p>
+                <p>Email: p.das@college.edu</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h3>Department of CSE</h3>
+                <p>Education, research and innovation.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="courses.html">Courses</a></p>
+                <p><a href="labs-notices.html">Labs & Notices</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>cse.office@college.edu</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CSE Department. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
