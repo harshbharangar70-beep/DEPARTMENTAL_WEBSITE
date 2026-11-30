@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSE Department | Labs & Notices</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">Dept. of CSE</a>
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="labs-notices.html" class="active">Labs & Notices</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header class="page-header">
+    <div class="container">
+        <h1>Laboratories & Notice Board</h1>
+        <p>Explore practical learning spaces and department updates.</p>
+    </div>
+</header>
+
+<!-- LABS -->
+<section>
+    <div class="container">
+        <div class="section-title">
+            <h2>Department Laboratories</h2>
+        </div>
+
+        <div class="grid-2">
+
+            <div class="card">
+                <img src="https://placehold.co/600x300/0f2942/ffffff?text=Programming+Lab"
+                     alt="Programming laboratory">
+                <h3>Programming & Data Structures Lab</h3>
+                <p><strong>Room:</strong> B-101</p>
+                <p><strong>Specifications:</strong> Desktop computers,
+                    C++, Java, Python and development tools.</p>
+                <p><strong>Lab In-Charge:</strong> Prof. A. Sharma</p>
+            </div>
+
+            <div class="card">
+                <img src="https://placehold.co/600x300/0369a1/ffffff?text=AI+ML+Lab"
+                     alt="AI and Machine Learning laboratory">
+                <h3>AI & Machine Learning Lab</h3>
+                <p><strong>Room:</strong> B-102</p>
+                <p><strong>Specifications:</strong> Computing systems,
+                    Python, ML frameworks and data analysis tools.</p>
+                <p><strong>Lab In-Charge:</strong> Dr. M. Verma</p>
+            </div>
+
+            <div class="card">
+                <img src="https://placehold.co/600x300/475569/ffffff?text=Networks+Lab"
+                     alt="Computer networks laboratory">
+                <h3>Computer Networks & Cybersecurity Lab</h3>
+                <p><strong>Room:</strong> B-103</p>
+                <p><strong>Specifications:</strong> Network simulators,
+                    networking systems and security learning tools.</p>
+                <p><strong>Lab In-Charge:</strong> Dr. R. Kumar</p>
+            </div>
+
+            <div class="card">
+                <img src="https://placehold.co/600x300/0284c7/ffffff?text=IoT+Lab"
+                     alt="IoT laboratory">
+                <h3>IoT & Embedded Systems Lab</h3>
+                <p><strong>Room:</strong> B-104</p>
+                <p><strong>Specifications:</strong> Microcontrollers,
+                    IoT kits, sensors and embedded systems platforms.</p>
+                <p><strong>Lab In-Charge:</strong> Prof. P. Das</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- NOTICES -->
+<section style="background:#e0f2fe;">
+    <div class="container">
+        <div class="section-title">
+            <h2>Digital Notice Board</h2>
+            <p>Latest departmental announcements</p>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn notice-filter active" data-filter="all">
+                All
+            </button>
+            <button class="filter-btn notice-filter" data-filter="exam">
+                Exams
+            </button>
+            <button class="filter-btn notice-filter" data-filter="event">
+                Events
+            </button>
+            <button class="filter-btn notice-filter" data-filter="academic">
+                Academic
+            </button>
+        </div>
+
+        <div class="notice" data-category="exam">
+            <p class="notice-date">30 November 2026</p>
+            <span class="badge">Exam</span>
+            <h3>End Semester Examination Schedule</h3>
+            <p>
+                Students are advised to check the examination timetable
+                and prepare according to the schedule.
+            </p>
+        </div>
+
+        <div class="notice" data-category="event">
+            <p class="notice-date">28 November 2026</p>
+            <span class="badge">Event</span>
+            <h3>Technical Innovation Workshop</h3>
+            <p>
+                A workshop on emerging technologies and student
+                innovation projects will be conducted.
+            </p>
+        </div>
+
+        <div class="notice" data-category="academic">
+            <p class="notice-date">25 November 2026</p>
+            <span class="badge">Academic</span>
+            <h3>Assignment Submission Reminder</h3>
+            <p>
+                Students should submit pending assignments to their
+                respective faculty members.
+            </p>
+        </div>
+
+        <div class="notice" data-category="exam">
+            <p class="notice-date">22 November 2026</p>
+            <span class="badge">Exam</span>
+            <h3>Internal Assessment Notice</h3>
+            <p>
+                Internal assessment details and instructions have
+                been shared with the respective classes.
+            </p>
+        </div>
+
+        <div class="notice" data-category="event">
+            <p class="notice-date">20 November 2026</p>
+            <span class="badge">Event</span>
+            <h3>Student Project Exhibition</h3>
+            <p>
+                Students are invited to participate in the
+                department project exhibition.
+            </p>
+        </div>
+
+        <div class="notice" data-category="academic">
+            <p class="notice-date">18 November 2026</p>
+            <span class="badge">Academic</span>
+            <h3>Registration for Technical Electives</h3>
+            <p>
+                Eligible students may register for their upcoming
+                technical elective courses.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h3>Department of CSE</h3>
+                <p>Education, research and innovation.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="faculty.html">Faculty</a></p>
+                <p><a href="courses.html">Courses</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>cse.office@college.edu</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CSE Department. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
