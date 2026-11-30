@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSE Department | Courses</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">Dept. of CSE</a>
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="courses.html" class="active">Courses</a></li>
+            <li><a href="labs-notices.html">Labs & Notices</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header class="page-header">
+    <div class="container">
+        <h1>Courses & Curriculum</h1>
+        <p>Explore our programs and academic curriculum.</p>
+    </div>
+</header>
+
+<!-- PROGRAMS -->
+<section>
+    <div class="container">
+        <div class="section-title">
+            <h2>Programs Offered</h2>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h3>B.Tech in CSE</h3>
+                <p><strong>Duration:</strong> 4 Years</p>
+                <p><strong>Intake:</strong> 120 Students (Illustrative)</p>
+                <p>
+                    <strong>Eligibility:</strong> 10+2 with required
+                    subjects and admission criteria.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>M.Tech in CSE</h3>
+                <p><strong>Duration:</strong> 2 Years</p>
+                <p><strong>Intake:</strong> 30 Students (Illustrative)</p>
+                <p>
+                    <strong>Eligibility:</strong> Bachelor's degree in
+                    engineering or a relevant discipline.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Ph.D. Research</h3>
+                <p><strong>Duration:</strong> Variable</p>
+                <p><strong>Intake:</strong> As per university guidelines</p>
+                <p>
+                    <strong>Eligibility:</strong> Master's degree or
+                    applicable research admission qualifications.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CURRICULUM -->
+<section style="background:#e0f2fe;">
+    <div class="container">
+        <div class="section-title">
+            <h2>B.Tech Curriculum</h2>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn tab-btn active" data-tab="year1">
+                1st Year
+            </button>
+            <button class="filter-btn tab-btn" data-tab="year2">
+                2nd Year
+            </button>
+            <button class="filter-btn tab-btn" data-tab="year3">
+                3rd Year
+            </button>
+            <button class="filter-btn tab-btn" data-tab="year4">
+                4th Year
+            </button>
+        </div>
+
+        <!-- YEAR 1 -->
+        <div class="tab-content active" id="year1">
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Course Code</th>
+                            <th>Course Title</th>
+                            <th>Type</th>
+                            <th>Credits</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>CS101</td>
+                            <td>Programming for Problem Solving</td>
+                            <td>Theory</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <td>CS102</td>
+                            <td>Programming Lab</td>
+                            <td>Lab</td>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <td>MA101</td>
+                            <td>Engineering Mathematics I</td>
+                            <td>Theory</td>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <td>CS103</td>
+                            <td>Digital Logic</td>
+                            <td>Theory</td>
+                            <td>3</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- YEAR 2 -->
+        <div class="tab-content" id="year2">
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Course Code</th>
+                            <th>Course Title</th>
+                            <th>Type</th>
+                            <th>Credits</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>CS201</td>
+                            <td>Data Structures & Algorithms</td>
+                            <td>Theory</td>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <td>CS202</td>
+                            <td>Data Structures Lab</td>
+                            <td>Lab</td>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <td>CS203</td>
+                            <td>Database Management Systems</td>
+                            <td>Theory</td>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <td>CS204</td>
+                            <td>Object Oriented Programming</td>
+                            <td>Theory</td>
+                            <td>3</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- YEAR 3 -->
+        <div class="tab-content" id="year3">
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Course Code</th>
+                            <th>Course Title</th>
+                            <th>Type</th>
+                            <th>Credits</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>CS301</td>
+                            <td>Operating Systems</td>
+                            <td>Theory</td>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <td>CS302</td>
+                            <td>Computer Networks</td>
+                            <td>Theory</td>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <td>CS303</td>
+                            <td>Machine Learning</td>
+                            <td>Theory</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <td>CS304</td>
+                            <td>Web Development Lab</td>
+                            <td>Lab</td>
+                            <td>2</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- YEAR 4 -->
+        <div class="tab-content" id="year4">
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Course Code</th>
+                            <th>Course Title</th>
+                            <th>Type</th>
+                            <th>Credits</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>CS401</td>
+                            <td>Cloud Computing</td>
+                            <td>Theory</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <td>CS402</td>
+                            <td>Software Engineering</td>
+                            <td>Theory</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <td>CS403</td>
+                            <td>Major Project</td>
+                            <td>Lab</td>
+                            <td>6</td>
+                        </tr>
+                        <tr>
+                            <td>CS404</td>
+                            <td>Cybersecurity</td>
+                            <td>Theory</td>
+                            <td>3</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h3>Department of CSE</h3>
+                <p>Education, research and innovation.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="faculty.html">Faculty</a></p>
+                <p><a href="labs-notices.html">Labs & Notices</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>cse.office@college.edu</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CSE Department. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
